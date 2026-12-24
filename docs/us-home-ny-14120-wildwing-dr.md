@@ -1,0 +1,11 @@
+# Wildwing Dr, North Tonawanda, NY 14120: Homes & Values
+
+> 46 homes on Wildwing Dr, North Tonawanda, NY 14120. Median assessed value: $534,400. Built between 2000 and 2006.
+
+## At a glance
+
+1. 46 homes on Wildwing Dr, North Tonawanda, NY 14120. Median assessed value: $534,400. Built between 2000 and 2006.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/ny/14120/wildwing-dr](https://www.aptologia.com/us/home/ny/14120/wildwing-dr)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

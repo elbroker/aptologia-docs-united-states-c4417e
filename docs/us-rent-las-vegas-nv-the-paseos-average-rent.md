@@ -1,0 +1,13 @@
+# Average Rent in The Paseos (Las Vegas, NV): $3,975/mo (Dec 2026)
+
+> The typical rent in The Paseos (Las Vegas, NV) is $3,975 per month: the median of 24 rentals listed in December 2026. 8 in 10 ask between $2,297 and $6,815.
+
+## Data summary
+
+1. What is the average rent in The Paseos (Las Vegas, NV)? The typical rent in The Paseos (Las Vegas, NV) is $3,975 per month: the median of 24 rentals listed in December 2026. 8 in 10 ask between $2,297 and $6,815.
+2. What income do I need to rent in The Paseos (Las Vegas, NV)? About $159,000 a year before taxes, so a $3,975 rent is 30% of your income.
+3. The typical rent in The Paseos (Las Vegas, NV) is $3,975 per month: the median of 24 rentals listed in December 2026. 8 in 10 ask between $2,297 and $6,815.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/las-vegas-nv/the-paseos/average-rent](https://www.aptologia.com/us/rent/las-vegas-nv/the-paseos/average-rent)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
