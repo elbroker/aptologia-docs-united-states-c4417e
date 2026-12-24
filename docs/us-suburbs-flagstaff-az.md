@@ -1,0 +1,14 @@
+# Suburbs of Flagstaff, AZ: 12 Cities by Distance and Rent
+
+> There are 12 cities and towns within 35 miles of Flagstaff, AZ. Sedona is the largest, with 9,619 people, and Williams has the lowest typical rent, at $1,174.
+
+## Key figures
+
+1. What cities are near Flagstaff? Sedona (25 miles), Village of Oak Creek (Big Park) (29 miles), Doney Park (8 miles), Cornville (35 miles), Williams (32 miles).
+2. What is the closest suburb to Flagstaff? Kachina Village, 7.7 miles away.
+3. Which Flagstaff suburbs have the cheapest homes? Red Lake ($323,400), Cornville ($367,100), Kachina Village ($413,500).
+4. There are 12 cities and towns within 35 miles of Flagstaff, AZ. Sedona is the largest, with 9,619 people, and Williams has the lowest typical rent, at $1,174.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/suburbs/flagstaff-az](https://www.aptologia.com/us/suburbs/flagstaff-az)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
